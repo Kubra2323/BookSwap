@@ -16,5 +16,19 @@ jobs:
           flutter-version: "3.24.0"
           channel: "stable"
       - run: flutter pub get
+      - name: Create placeholder firebase_options.dart for CI
+        run: |
+          cat << 'EOF' > lib/firebase_options.dart
+          import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
+
+          class DefaultFirebaseOptions {
+            static FirebaseOptions get currentPlatform => const FirebaseOptions(
+                  apiKey: 'ci-placeholder-key',
+                  appId: '1:000000000000:web:0000000000000000',
+                  messagingSenderId: '000000000000',
+                  projectId: 'ci-placeholder-project',
+                );
+          }
+          EOF
       - run: flutter analyze
       - run: flutter test

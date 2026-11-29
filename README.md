@@ -14,10 +14,10 @@ Our team has 4 members, so both tracks are deep (see `docs/data_plan.md`):
 - **Deep track A (own model):** condition classifier (Like New / Good / Fair) from photos of the book, running on the phone.
 - **Deep track B (generative AI):** book recognition from a cover photo (structured JSON), plus a price suggestion agent with two tools: book lookup and search of similar listings.
 
-## Architecture Decision Records (ADRs)
-- `docs/adr/0001-navigation-and-state-management.md`
-- `docs/adr/0002-firebase-auth-firestore-and-secret-hygiene.md`
-- `docs/adr/0003-ai-role-and-development-workflow.md`
+## AI Decision Records (ADRs)
+- [ADR-001: Keep the deployed Firestore security rules in the repository](docs/adr/0001-firestore-security-rules.md)
+- [ADR-002: Choose two deep AI tracks and write the data plan](docs/adr/0002-ai-tracks-and-data-plan.md)
+- [ADR-003: Remove the old architecture ADRs](docs/adr/0003-remove-old-adrs.md)
 
 ## Team Members
 - Osman Büyükpoyraz

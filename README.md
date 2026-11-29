@@ -9,6 +9,11 @@ COMP 205 term project – BookSwap: second-hand textbooks with an AI price guide
 - Book details view (`book_detail_screen.dart`)
 - Navigation with `go_router` and state management with `Provider`
 
+## AI tracks
+Our team has 4 members, so both tracks are deep (see `docs/data_plan.md`):
+- **Deep track A (own model):** condition classifier (Like New / Good / Fair) from photos of the book, running on the phone.
+- **Deep track B (generative AI):** book recognition from a cover photo (structured JSON), plus a price suggestion agent with two tools: book lookup and search of similar listings.
+
 ## Architecture Decision Records (ADRs)
 - `docs/adr/0001-navigation-and-state-management.md`
 - `docs/adr/0002-firebase-auth-firestore-and-secret-hygiene.md`
